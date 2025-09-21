@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR EMPRESA J J Leite - Artigos de Colchoaria</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #1a5276;
+            --secondary-color: #2e86c1;
+            --accent-color: #f39c12;
+        }
+        
+        .bg-primary-custom {
+            background-color: var(--primary-color);
+        }
+        
+        .btn-primary-custom {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            color: white;
+        }
+        
+        .btn-primary-custom:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        .btn-highlight {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+            color: white;
+            font-weight: bold;
+        }
+        
+        .btn-highlight:hover {
+            background-color: #e67e22;
+            border-color: #e67e22;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0;
+            color: white;
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .product-card {
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-house-heart"></i> VR EMPRESA J J Leite
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-highlight" href="#" target="_blank">Portal VR</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-highlight" href="#" target="_blank">Estabelecimento VR</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-highlight" href="#" target="_blank">VR Empresa</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Bem-vindo à VR EMPRESA J J Leite</h1>
+            <p class="lead">Sua melhor opção em artigos de colchoaria para um sono perfeito</p>
+            <div class="mt-5">
+                <a class="btn btn-highlight btn-lg me-3" href="#produtos">Ver Produtos</a>
+                <a class="btn btn-outline-light btn-lg me-3" href="#contato">Fale Conosco</a>
+                <a class="btn btn-highlight btn-lg" href="#" target="_blank">Portal VR</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Sobre Nossa Empresa</h2>
+                    <p class="lead">A VR EMPRESA J J Leite é especializada em comércio varejista de artigos de colchoaria, oferecendo produtos de alta qualidade para garantir seu conforto e bem-estar.</p>
+                    <p>Com CNPJ 11.110.243/0003-60, estamos no mercado para proporcionar as melhores soluções em colchões, travesseiros e acessórios para dormir. Nossa missão é melhorar a qualidade do seu sono com produtos duráveis e confortáveis.</p>
+                    <div class="mt-4">
+                        <a class="btn btn-primary-custom me-2" href="#" target="_blank">Estabelecimento VR</a>
+                        <a class="btn btn-highlight" href="#" target="_blank">VR Empresa</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="img-fluid rounded" alt="Nossa loja">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Por que escolher nossos produtos?</h2>
+                <p class="lead">Oferecemos o melhor em conforto e qualidade</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 text-center mb-4">
+                    <i class="bi bi-stars feature-icon"></i>
+                    <h4>Alta Qualidade</h4>
+                    <p>Utilizamos materiais premium para garantir durabilidade e conforto incomparáveis.</p>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <i class="bi bi-truck feature-icon"></i>
+                    <h4>Entrega Rápida</h4>
+                    <p>Entregamos em toda a região, garantindo que você receba seu produto rapidamente.</p>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <i class="bi bi-currency-dollar feature-icon"></i>
+                    <h4>Melhor Preço</h4>
+                    <p>Oferecemos preços competitivos com a melhor relação custo-benefício do mercado.</p>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a class="btn btn-highlight" href="#" target="_blank">Portal VR</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produtos" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Nossos Produtos</h2>
+                <p class="lead">Conheça nossa linha completa de artigos de colchoaria</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Colchões">
+                        <div class="card-body">
+                            <h5 class="card-title">Colchões</h5>
+                            <p class="card-text">Colchões de espuma, molas e pillow top com diversas densidades para seu conforto.</p>
+                            <a href="#" class="btn btn-primary-custom">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Travesseiros">
+                        <div class="card-body">
+                            <h5 class="card-title">Travesseiros</h5>
+                            <p class="card-text">Travesseiros ergonômicos de diversos materiais para um apoio perfeito.</p>
+                            <a href="#" class="btn btn-primary-custom">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Cama Box">
+                        <div class="card-body">
+                            <h5 class="card-title">Cama Box</h5>
+                            <p class="card-text">Conjuntos completos de cama box com cabeceiras elegantes e funcionais.</p>
+                            <a href="#" class="btn btn-primary-custom">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a class="btn btn-highlight btn-lg" href="#" target="_blank">Estabelecimento VR</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>O que nossos clientes dizem</h2>
+                <p class="lead">Depoimentos de quem já experimentou nossos produtos</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="bi bi-chat-quote feature-icon"></i>
+                            <p class="card-text">"Comprei um colchão na VR Empresa e mudou completamente minha qualidade de sono. Super recomendo!"</p>
+                            <h5 class="card-title">Maria Silva</h5>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="bi bi-chat-quote feature-icon"></i>
+                            <p class="card-text">"Atendimento excelente e produtos de primeira qualidade. Fiquei muito satisfeito com a compra."</p>
+                            <h5 class="card-title">João Santos</h5>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="bi bi-chat-quote feature-icon"></i>
+                            <p class="card-text">"Os travesseiros são incríveis! Resolveram meu problema de dor no pescoço. Ótimo custo-benefício."</p>
+                            <h5 class="card-title">Ana Oliveira</h5>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a class="btn btn-highlight" href="#" target="_blank">VR Empresa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Entre em Contato</h2>
+                <p class="lead">Estamos à disposição para melhor atendê-lo</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nome</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Telefone</label>
+                            <input type="tel" class="form-control" id="phone">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom">Enviar Mensagem</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Informações de Contato</h5>
+                            <p><i class="bi bi-geo-alt-fill me-2"></i> Endereço: Av. Principal, 123 - Centro, Cidade - Estado</p>
+                            <p><i class="bi bi-telephone-fill me-2"></i> Telefone: (11) 3456-7890</p>
+                            <p><i class="bi bi-whatsapp me-2"></i> WhatsApp: (11) 9 9999-8888</p>
+                            <p><i class="bi bi-envelope-fill me-2"></i> Email: contato@vrempresajjleite.com.br</p>
+                            <hr>
+                            <h5 class="card-title">Horário de Funcionamento</h5>
+                            <p>Segunda a Sexta: 9h às 18h</p>
+                            <p>Sábado: 9h às 13h</p>
+                            <p>Domingo: Fechado</p>
+                        </div>
+                    </div>
+                    <div class="mt-3 text-center">
+                        <a class="btn btn-highlight me-2" href="#" target="_blank">Portal VR</a>
+                        <a class="btn btn-highlight me-2" href="#" target="_blank">Estabelecimento VR</a>
+                        <a class="btn btn-highlight" href="#" target="_blank">VR Empresa</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>VR EMPRESA J J Leite</h5>
+                    <p>Comércio Varejista de Artigos de Colchoaria LTDA</p>
+                    <p>CNPJ: 11.110.243/0003-60</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#inicio" class="text-white">Início</a></li>
+                        <li><a href="#sobre" class="text-white">Sobre</a></li>
+                        <li><a href="#produtos" class="text-white">Produtos</a></li>
+                        <li><a href="#contato" class="text-white">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Redes Sociais</h5>
+                    <div class="d-flex">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-whatsapp fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-linkedin fs-4"></i></a>
+                    </div>
+                    <div class="mt-3">
+                        <a class="btn btn-sm btn-highlight me-2" href="#" target="_blank">Portal VR</a>
+                        <a class="btn btn-sm btn-highlight me-2" href="#" target="_blank">Estabelecimento VR</a>
+                        <a class="btn btn-sm btn-highlight" href="#" target="_blank">VR Empresa</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-0 mb-4">
+            <div class="text-center">
+                <p>&copy; 2023 VR EMPRESA J J Leite - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
